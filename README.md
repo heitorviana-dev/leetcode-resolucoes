@@ -12,6 +12,7 @@ leetcode-resolucoes/
 └── resolucoes/
     ├── 35.ipynb      # Search Insert Position
     └── 704.ipynb     # Binary Search
+    ...
 ```
 
 Cada arquivo notebook contém:
@@ -30,6 +31,8 @@ Cada arquivo notebook contém:
 |---|----------|-------------|------|
 | 35 | [Search Insert Position](resolucoes/35.ipynb) | Fácil | Binary Search |
 | 704 | [Binary Search](resolucoes/704.ipynb) | Fácil | Binary Search |
+| 278 | [First Bad Version](resolucoes/278.ipynb) | Fácil | Binary Search |
+| 69 | [Sqrt(x)](resolucoes/69.ipynb) | Fácil | Binary Search |
 
 ## 🚀 Como Usar
 
@@ -37,10 +40,4 @@ Cada arquivo notebook contém:
 2. Abra os notebooks com Jupyter Notebook
 3. Execute as células para testar as soluções
 
-## 📊 Resumo de Algoritmos
-
-- **Binary Search**: Problemas 35, 704
-
----
-
-*Última atualização: 30 de março de 2026*
+*Última atualização: 01 de abril de 2026*
